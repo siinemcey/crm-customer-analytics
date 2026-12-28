@@ -1,0 +1,15 @@
+criterion,weighted_satisfaction_index_out_of_100,pearson_r_with_overall_satisfaction
+Website / App Performance,41.69117647,0.51958488
+Delivery Time Convenience,53.94776876,0.34073254
+Ease of Online Ordering,44.51064909,0.45959109
+Product Findability / Navigation,49.69827586,0.28252851
+Product Quality,54.42697769,0.4460656
+Checkout Experience,59.89604462,0.5267229
+Website / App User Experience,63.64604462,0.54785647
+Product Variety,59.94421907,0.65855
+Customer Service Quality,62.57606491,0.52620004
+Delivery Options / Flexibility,61.53904665,0.44240754
+Packaging Quality,70.48935091,0.4970231
+Payment Experience,61.28549696,0.38756395
+Order Fulfillment Service,69.84533469,0.50749624
+Product Condition on Arrival,58.54716024,0.53940631
